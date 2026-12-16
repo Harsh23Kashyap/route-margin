@@ -1,0 +1,232 @@
+{
+  "states": [
+    {
+      "query": "query_data/123SpinPlank/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/123SpinPlank/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/123SpinPlank/Query3.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/123SpinPlank/Query4.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/123SpinPlank/Query5.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/123SpinPlank/Query6.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/3SpinFwd/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/3SpinFwd/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/3SpinFwd/Query3.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer1/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer1/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer1/Query3.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer1/Query4.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer1/Query5.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer1/Query6.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer2/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer2/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer2/Query3.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer2/Query4.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer3/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer3/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer3/Query3.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer3/Query4.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer3/Query5.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Designer3/Query6.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Hard/BigOne.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Hard/BlockButtonWallWrap.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Hard/RevSpinLily9Jumps.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Hard/SpinnerTrussButton.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Hard/UpAndDownFull.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Hard/UpAndDownMid.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/Hard/UpAndDownSmall.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/MultiPlatRide/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/MultiPlatRide/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/MultiPlatRide/Query3.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/PlatSlideCheck/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/PlatSlideCheck/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/PlatSlideCheck/Query3.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/RevSpinLily/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/RevSpinLily/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/RevSpinLily/Query3.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/RidePlatDoor/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/RidePlatDoor/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/RidePlatDoor/Query3.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/RidePlatDoor/Query4.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/RunToSafety/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/RunToSafety/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/RunToSafety/Query3.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/SineWave/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/SineWave/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/SlashingLava/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/SlashingLava/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/SpikyLogRoll/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/SpikyLogRoll/Query2.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/TwoWaySlowSpin/Query1.json",
+      "state": "complete"
+    },
+    {
+      "query": "query_data/TwoWaySlowSpin/Query2.json",
+      "state": "complete"
+    }
+  ],
+  "attempted": 56,
+  "expected": 56,
+  "all_complete": true,
+  "elapsed_seconds": 30.960325542000646
+}

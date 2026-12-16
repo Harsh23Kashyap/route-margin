@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/opt/homebrew/bin/python3.11",
+    "study/run.py",
+    "--output",
+    "first-results"
+  ],
+  "prospective_head": "384185c305403fb84db63d8da5092b493ea74916",
+  "returncode": 0,
+  "elapsed_seconds": 32.06161689758301,
+  "scientific_run": true
+}

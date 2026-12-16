@@ -1,0 +1,454 @@
+{
+  "purpose": "Input-only prospective inventory; source published tables already read; no new query outcomes generated.",
+  "count": 56,
+  "queries": [
+    {
+      "path": "query_data/123SpinPlank/Query1.json",
+      "sha256": "b0a34eaec336bb264c3f16a16c6d8a99ae5ef2484fb6e07fa1ec4cbf3954ca78",
+      "family": "123SpinPlank",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 12
+    },
+    {
+      "path": "query_data/123SpinPlank/Query2.json",
+      "sha256": "1ec1d388eb10351355caa0ba899e3f620107f0ee683e4d8081d285b6d61c963f",
+      "family": "123SpinPlank",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 12
+    },
+    {
+      "path": "query_data/123SpinPlank/Query3.json",
+      "sha256": "c22378831967caf521b547fec7ad7ac641010fb41adb248b7446f1fb8e4a4e2e",
+      "family": "123SpinPlank",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 13
+    },
+    {
+      "path": "query_data/123SpinPlank/Query4.json",
+      "sha256": "e93b805a634cf70f9316f8ecaf5368cca8b86d44f2556ed6d22a63a3a52367e4",
+      "family": "123SpinPlank",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 13
+    },
+    {
+      "path": "query_data/123SpinPlank/Query5.json",
+      "sha256": "82bbdc456405a2fda8088a42c94f69a67e5631a973f291147cfde8a1fef039be",
+      "family": "123SpinPlank",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 12
+    },
+    {
+      "path": "query_data/123SpinPlank/Query6.json",
+      "sha256": "eb70fef8ed82d8b8aab94af332213c7df173ebd34bafc1cddc23218a872ef839",
+      "family": "123SpinPlank",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 12
+    },
+    {
+      "path": "query_data/3SpinFwd/Query1.json",
+      "sha256": "90ad277e65568b8783eb4a1423b1e26c5c4de531a329f7a70887997fd95ee4d8",
+      "family": "3SpinFwd",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 9
+    },
+    {
+      "path": "query_data/3SpinFwd/Query2.json",
+      "sha256": "458ca9f04b2ae7e8a0285c76e67ccd788e2719c372628c4f84d4d461e41a9ab2",
+      "family": "3SpinFwd",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 9
+    },
+    {
+      "path": "query_data/3SpinFwd/Query3.json",
+      "sha256": "91724165086974edd9227a875d5b40f8acefbc3c9dc630e0e4082ae43a3fe635",
+      "family": "3SpinFwd",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 9
+    },
+    {
+      "path": "query_data/Designer1/Query1.json",
+      "sha256": "61aebd2d0697d166b6bfe6ac971360db9c5b66aa12291df9f062e19fa11f04dd",
+      "family": "Designer1",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 12
+    },
+    {
+      "path": "query_data/Designer1/Query2.json",
+      "sha256": "2b60294239a79981ae48a2a9092780520781799e57fd5460a33942e61437fe93",
+      "family": "Designer1",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 16
+    },
+    {
+      "path": "query_data/Designer1/Query3.json",
+      "sha256": "be73937a9ac3e21a050890982e3f854c0912bd6b4ab8166b541fc5e60443a49c",
+      "family": "Designer1",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 49
+    },
+    {
+      "path": "query_data/Designer1/Query4.json",
+      "sha256": "ba51303b5b6ba9b861a4fc5dcd2bde581b744067e44105e03ce7b32a5706ca91",
+      "family": "Designer1",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 51
+    },
+    {
+      "path": "query_data/Designer1/Query5.json",
+      "sha256": "cbee61c1976cd319f43dc26364f0836b6b2acf66f1bcaa14b027be2fbbbc4e17",
+      "family": "Designer1",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 17
+    },
+    {
+      "path": "query_data/Designer1/Query6.json",
+      "sha256": "113449cf346760c0f6ae2c842ef02ef76afc7a70cc5a6b808e09ef2b4dc63f07",
+      "family": "Designer1",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 17
+    },
+    {
+      "path": "query_data/Designer2/Query1.json",
+      "sha256": "4dd776d8758cafa16f9ecd2f7285ec279a73f0e3737869382b5f2945d5bc53d8",
+      "family": "Designer2",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 14
+    },
+    {
+      "path": "query_data/Designer2/Query2.json",
+      "sha256": "c0a9b4569da76a322f30c46875e1efac0c24819f16bac781dfb0e411b41470cc",
+      "family": "Designer2",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 10
+    },
+    {
+      "path": "query_data/Designer2/Query3.json",
+      "sha256": "bca23ed4c8ad9d8e72e8226752c3a1f496522e4b1b696021dd1bd6dc97f6e6a6",
+      "family": "Designer2",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 10
+    },
+    {
+      "path": "query_data/Designer2/Query4.json",
+      "sha256": "b772903b59fd2cadc682abba1ab74f251b72f06b7aa170c7586312b1c7dcf2cd",
+      "family": "Designer2",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 10
+    },
+    {
+      "path": "query_data/Designer3/Query1.json",
+      "sha256": "d4ade349abfd49600e113f33c344fcc1bb79f59e705c4a77359b5f7d82687547",
+      "family": "Designer3",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 10
+    },
+    {
+      "path": "query_data/Designer3/Query2.json",
+      "sha256": "3aaa708904052e1ab77863faede0088d270c37bf6e0a2b760ccd193a36ffb122",
+      "family": "Designer3",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 10
+    },
+    {
+      "path": "query_data/Designer3/Query3.json",
+      "sha256": "b133ffc2ed589021a44c2ec5c6b87fadb9d873471c664327971a5fb379db849c",
+      "family": "Designer3",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 9
+    },
+    {
+      "path": "query_data/Designer3/Query4.json",
+      "sha256": "7facb73852e8a6973cf419f4845a2894d9da235cd33529a965681dc60c9f0628",
+      "family": "Designer3",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 10
+    },
+    {
+      "path": "query_data/Designer3/Query5.json",
+      "sha256": "5c50225976566045a1502dd3fcc0313db9dd0bd21af297445b93a39e72619bc2",
+      "family": "Designer3",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 9
+    },
+    {
+      "path": "query_data/Designer3/Query6.json",
+      "sha256": "f81345fecdff658ae4e4c968f32aa74548ac39c0ebf8b21dfa41b0b4113b9e20",
+      "family": "Designer3",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 9
+    },
+    {
+      "path": "query_data/Hard/BigOne.json",
+      "sha256": "8f2a72b61b59fc228ba1e79ef223f0df7045f2ac99416254cba1aaf9fe39c691",
+      "family": "Hard",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 53
+    },
+    {
+      "path": "query_data/Hard/BlockButtonWallWrap.json",
+      "sha256": "8148d025a89d29c3a392c782732384cccbea343ee41dee771499fff76127f419",
+      "family": "Hard",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 15
+    },
+    {
+      "path": "query_data/Hard/RevSpinLily9Jumps.json",
+      "sha256": "4cf71190c0ae8bb6c5256d823f024129c34eb0f68998560ba75831320b8311e8",
+      "family": "Hard",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 9,
+      "parts": 18
+    },
+    {
+      "path": "query_data/Hard/SpinnerTrussButton.json",
+      "sha256": "58bdb5ec9e52f8504c49aadc1984cc86f76e0724febcc2317feb4f98dcc14956",
+      "family": "Hard",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 12
+    },
+    {
+      "path": "query_data/Hard/UpAndDownFull.json",
+      "sha256": "740345308dc929b29d992347cee8844c71abf01b6d7233ba278aadd8f6983955",
+      "family": "Hard",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 33
+    },
+    {
+      "path": "query_data/Hard/UpAndDownMid.json",
+      "sha256": "5d983ecf01c85a51e601ff647a7fe7010fd31f4904745ba767343f2f72e9411a",
+      "family": "Hard",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 18
+    },
+    {
+      "path": "query_data/Hard/UpAndDownSmall.json",
+      "sha256": "0672e6491ce41b012063af4809461cd29c699947513053f70445eac05ee7835b",
+      "family": "Hard",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 15
+    },
+    {
+      "path": "query_data/MultiPlatRide/Query1.json",
+      "sha256": "4b66b7c385d00243736559969ea40657bcf3f400d365aec50e189c724677d9ab",
+      "family": "MultiPlatRide",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 8
+    },
+    {
+      "path": "query_data/MultiPlatRide/Query2.json",
+      "sha256": "7d0f55dc6e0ee9828fc1fd079d2b8950c9dc1e2f9abe10620178d07e03c72b9f",
+      "family": "MultiPlatRide",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 0,
+      "parts": 8
+    },
+    {
+      "path": "query_data/MultiPlatRide/Query3.json",
+      "sha256": "854c6b1891a7079a22934bd2dc2c2b131ababf08d69f97116a7ccede8579a413",
+      "family": "MultiPlatRide",
+      "max_traj_steps": 600,
+      "max_traj_jumps": 0,
+      "parts": 8
+    },
+    {
+      "path": "query_data/PlatSlideCheck/Query1.json",
+      "sha256": "55c82454711fedd7689ac73cd50818f799ae430b2a9bf23459383520ad1ec069",
+      "family": "PlatSlideCheck",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 12
+    },
+    {
+      "path": "query_data/PlatSlideCheck/Query2.json",
+      "sha256": "4fb974e553d0382d2cb83acecccfdff884ad30391c251c46c3718b16bbd28bfc",
+      "family": "PlatSlideCheck",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 12
+    },
+    {
+      "path": "query_data/PlatSlideCheck/Query3.json",
+      "sha256": "bc1f2a35d21d5373d84cdf4085843b4855700ffa4c71dc7d3d645f3414af0970",
+      "family": "PlatSlideCheck",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 12
+    },
+    {
+      "path": "query_data/RevSpinLily/Query1.json",
+      "sha256": "b2f52435ff990c33546657ef88c69f4efe812d5f58b76f9c70252fceabecd55f",
+      "family": "RevSpinLily",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 14
+    },
+    {
+      "path": "query_data/RevSpinLily/Query2.json",
+      "sha256": "840ae535e6cc979b56eee0a750974a82042ed58a7ceca2a361cfccc88224a7e7",
+      "family": "RevSpinLily",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 9,
+      "parts": 14
+    },
+    {
+      "path": "query_data/RevSpinLily/Query3.json",
+      "sha256": "c33774dab39f462cb4e8abee5a12ba5bb8867a6c5d9b78738ad7778250f90647",
+      "family": "RevSpinLily",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 9,
+      "parts": 15
+    },
+    {
+      "path": "query_data/RidePlatDoor/Query1.json",
+      "sha256": "9b0d8311911cb5697ea7b3260409e9a00d0863374f5d4bda7f8a878b5a8135c4",
+      "family": "RidePlatDoor",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 9
+    },
+    {
+      "path": "query_data/RidePlatDoor/Query2.json",
+      "sha256": "d8f8dcd513e6fc98d987db70451cde90600a78963bc393561581a33606d434ae",
+      "family": "RidePlatDoor",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 10
+    },
+    {
+      "path": "query_data/RidePlatDoor/Query3.json",
+      "sha256": "da08728f2b6897dcd78838fd7f5de6051d82482a1b8865b28fe8296503eb4ab6",
+      "family": "RidePlatDoor",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 10
+    },
+    {
+      "path": "query_data/RidePlatDoor/Query4.json",
+      "sha256": "7b357571c76407ae5a3d2008f67da416b91e6c70b7ed74278efd604e33fbeaad",
+      "family": "RidePlatDoor",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 10
+    },
+    {
+      "path": "query_data/RunToSafety/Query1.json",
+      "sha256": "fe9dcc0d32ff59b317cd10f1905100973ced404b5f4081b37bc75d4cb98ea305",
+      "family": "RunToSafety",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 8
+    },
+    {
+      "path": "query_data/RunToSafety/Query2.json",
+      "sha256": "a398493919a97218dab9cda8d1b4c5dff27b003f49d8679426e260a240b81b44",
+      "family": "RunToSafety",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 8
+    },
+    {
+      "path": "query_data/RunToSafety/Query3.json",
+      "sha256": "83b854575fb367c39bf48ac695910f26dd3b91eb1cd14b5467d1ec3984dedcb1",
+      "family": "RunToSafety",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 8
+    },
+    {
+      "path": "query_data/SineWave/Query1.json",
+      "sha256": "764c4a3e1746c77482eca5b3793f4724de1dc94fbb1d75429366da6ef4710cb2",
+      "family": "SineWave",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 7
+    },
+    {
+      "path": "query_data/SineWave/Query2.json",
+      "sha256": "48cbd51ca0b58f7f5df9749239f3b23080db8c5b24423dfa81763fee2dbfe9de",
+      "family": "SineWave",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 8
+    },
+    {
+      "path": "query_data/SlashingLava/Query1.json",
+      "sha256": "7243d1514d7a25eae1e8fe68bc7de5144c58f9cb911aff0821e229d8d0a6106a",
+      "family": "SlashingLava",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 9
+    },
+    {
+      "path": "query_data/SlashingLava/Query2.json",
+      "sha256": "a4c7df9472e334a43cfb7e63008a0530b1f04cd70beecc8d9e0db71e23f205dd",
+      "family": "SlashingLava",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 10
+    },
+    {
+      "path": "query_data/SpikyLogRoll/Query1.json",
+      "sha256": "afc3983950c6fd37922b3e62357f4bd5657ed4ec863a79acb936128d3379fe30",
+      "family": "SpikyLogRoll",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 10
+    },
+    {
+      "path": "query_data/SpikyLogRoll/Query2.json",
+      "sha256": "74af1eadc6f498a5fddd07a91d7829f704584a350c9e612851827da0e913e957",
+      "family": "SpikyLogRoll",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 10
+    },
+    {
+      "path": "query_data/TwoWaySlowSpin/Query1.json",
+      "sha256": "69ed04eec6ef804cfbf828078899978aea9ce2d1f38afc7adaedc1a1ad9583e4",
+      "family": "TwoWaySlowSpin",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 13
+    },
+    {
+      "path": "query_data/TwoWaySlowSpin/Query2.json",
+      "sha256": "e467aaeb841bfdbf2fcaeb9d351bcc45330aa57455cbbd03b385aa860cd86e6f",
+      "family": "TwoWaySlowSpin",
+      "max_traj_steps": 3000,
+      "max_traj_jumps": 3000,
+      "parts": 13
+    }
+  ]
+}

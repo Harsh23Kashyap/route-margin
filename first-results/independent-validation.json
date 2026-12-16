@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "query_files": 56,
+  "replay_lanes": 650,
+  "mask_entries_checked": 35690,
+  "arithmetic": "independent exact rational primary",
+  "scope": "Saved evidence, fixed masks, selector choices and counts; does not independently implement physics."
+}

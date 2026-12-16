@@ -1,0 +1,33 @@
+# Frozen study: screening executable solutions for action-loss survival
+
+This protocol precedes all new outcomes on the 56 released queries. The main paper and its published supplementary results were read during intake. Authored flat-course platform tests are development fixtures, excluded from this study.
+
+## Scientific question and limits
+
+Does choosing a nominally successful action sequence using separate perturbation replays improve held-out survival over choosing the shortest successful sequence from the same fixed pool? This extends the source's design-feedback application with a measured replay-selection comparison. It is not a new Go-Explore method, GPU timing reproduction, human playtest, new policy, formal unsolvability result or claim that action noise was absent from the source. Candidate generation uses only the released pretrained policy, without Go-Explore or retraining. Empty candidate pools must remain visible.
+
+## Inputs, platform and candidate generation
+
+All 56 JSON inputs/15 source folders in QUERY_INPUT_INVENTORY.json, lexicographically ordered, unchanged geometry and query caps. No outcome-based subset or difficulty-tier selection. Policy MD5 5b1c859f85c9abad35c79a988bc36f3a; strict 836-input/256-wide three-layer source architecture load using weights_only=True. Pinned upstream f89480635c7c32ed2f2d858a65abfbe0a161f3bb, Madrona8e12bed4691094f41a5ecacbaa6860fe61277658. CPU only, Python3.11/Torch2.12.0, two Torch threads. Explicit portability and missing-success-getter observation patches are frozen; all build failures retained. This is an adapted source execution.
+
+Two persistent simulator instances, 8 candidate worlds initialized with seed4242001 and 25 replay worlds with seed4242002; query order is fixed and resets advance the source's RNG counters. Each query receives eight stochastic policy rollouts, one initial episode each, no retries. Torch seed is SHA256-derived from `candidate-actions|<query-path>` using the first four big-endian bytes. Disable step observation as source CLI default, keep physics and lidar observations, no action delay, locked agent orientation. Stop each candidate at its first success/death/episode termination/nonfinite position or query step cap (600 or3000). All remaining batch lanes get zero actions but are not counted as additional candidates. Save actual applied actions, positions, jump counts, start checkpoints and event. Goal-terminal positions can be the new episode's reset position because the source resets in that step; label this in the application.
+
+Source jump-limit convention: only 0<max_traj_jumps<10 is a limit; other values are unlimited. Disable proposed jump once its budget is exhausted, and require actual count<=cap for success. Ordered waypoints/avoid regions are executed by the original simulator. All candidate and replay decisions use its exposed success flag rather than a proximity proxy.
+
+## Replay screening and held-out evaluation
+
+Every valid candidate is replayed from its own saved exact start checkpoint across 25 lanes: lane0 zero loss, lanes1–8 screening, lanes9–24 held out. Each lane uses the same original query-step deadline. After saved actions end, execute zero actions until termination/deadline. Each nonzero lane independently drops the entire four-component action to all-zero with probability0.02 per step. NumPy default_rng seed is SHA256-derived from `action-loss-v1|<query-path>|screen-or-heldout|<zero-based-trial>`. Masks are common across candidates within a query, independent between screening/held-out groups, and generated without outcomes. Save full masks (including steps after early terminal), all simulated positions and actual termination/success/jump counts. This tests open-loop action loss, not closed-loop adaptation, real network latency or human ability.
+
+Zero-loss replay must succeed for every accepted candidate. Any mismatch makes that query fail the replay gate and the primary incomplete, without dropping or replacing the candidate. Authored checkpoint parity checks are necessary plumbing evidence, not a blanket guarantee for all game levels.
+
+## Selectors and primary outcome
+
+All selectors use the same nominal pool: fixed candidate-ID order, shortest nominal sequence (then ID), fixed SHA256 candidate hash order, and screened selector. Screened selector maximizes screening successes; ties go to shortest nominal length then ID. It never consults held-out outcomes. Fixed-ID order is not described as chronological first-found because candidate worlds run in parallel.
+
+Primary is the equally query-weighted held-out success-rate difference, screened minus shortest, over all56 queries; no-candidate queries contribute0 to both. Each candidate has16 held-out trials. Report coverage, all four macro success rates, positive/negative/tied queries, and the conditional difference among pool-covered queries separately. Paired cluster bootstrap resamples15 source folders with replacement10,000times, seed2026121601; each sampled family contributes all its queries. Report2.5/97.5percentiles with the finite-panel/nonrandom-query caveat. No significance threshold or positive-result requirement. Full screening/replay cost (25lanes including checks and held-out evaluation) and candidate batch world-steps are reported; this extra screening is not free or a search-speedup claim.
+
+## Failure, retention and validation
+
+Exactly one pass; fresh output path required. Preserve first output for every query, including errors. No outcome inspection during collection beyond completed-job count. A platform/runtime exception is recorded and the next query attempted; nonfinite coordinates are represented as null with explicit nonfinite event. Four-hour campaign guard is checked between bounded query jobs; unattempted queries make the primary incomplete. A complete primary requires all56 query jobs complete and all zero-loss checks pass; otherwise primary remains null with no survivor average. No new scientific reruns or settings changes after freeze.
+
+The independent validator checks original query order, candidate/action bounds and caps, exact mask regeneration, all lane groups, source-event consistency, selector choices and exact rational primary arithmetic from saved evidence. It does not independently implement physics. Analysis/validator and runner are frozen together; any later correction preserves original analysis and is explicitly separate. Source files, module and policy hashes are recorded in STUDY_FREEZE.json. Raw start checkpoints, applied actions, traces, all events/masks, terminal receipt and initial analysis are retained. Only after terminal collection: analyze, validate, write findings and build the application. No outreach is part of this run.

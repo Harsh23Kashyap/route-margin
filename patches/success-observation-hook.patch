@@ -1,0 +1,12 @@
+diff --git a/src/bindings.cpp b/src/bindings.cpp
+index fd2324a..c4e37f9 100644
+--- a/src/bindings.cpp
++++ b/src/bindings.cpp
+@@ -126,6 +126,7 @@ enum class LevelType : uint32_t {
+         .def("action_tensor", &Manager::actionTensor)
+         .def("reward_tensor", &Manager::rewardTensor)
+         .def("done_tensor", &Manager::doneTensor)
++        .def("success_tensor", &Manager::successTensor)
+         .def("agent_txfm_obs_tensor",
+              &Manager::agentTxfmObsTensor)
+         .def("agent_interact_obs_tensor",

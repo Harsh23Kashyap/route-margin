@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "query_count": 56,
+  "family_bootstrap_recomputed_from_integer_totals": [
+    -0.0020833333333333333,
+    0.06370251225490195
+  ],
+  "fixed_id_and_hash_baselines_checked": true,
+  "no_physics_rerun": true
+}

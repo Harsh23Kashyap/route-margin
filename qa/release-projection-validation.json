@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "query_projections": 56,
+  "trial_projections": 650,
+  "recorded_position_rows": 320566,
+  "data_files": 707,
+  "first_evidence_seals": 119,
+  "scope": "Every projected geometry, candidate, outcome, action sequence and visible trace row checked against original sealed evidence."
+}

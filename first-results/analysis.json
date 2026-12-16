@@ -1,0 +1,1259 @@
+{
+  "primary_state": "complete",
+  "primary": {
+    "query_count": 56,
+    "family_count": 15,
+    "mean_heldout_difference": 0.0234375,
+    "paired_family_bootstrap_95": [
+      -0.0020833333333333333,
+      0.06370251225490195
+    ],
+    "higher": 3,
+    "lower": 1,
+    "tied": 52,
+    "pool_covered_queries": 10,
+    "conditional_mean_difference": 0.13125,
+    "macro_success_rates": {
+      "fixed_order": 0.07477678571428571,
+      "shortest": 0.07589285714285714,
+      "hash": 0.07477678571428571,
+      "screened": 0.09933035714285714
+    },
+    "candidate_world_steps": 422304,
+    "replay_world_steps": 359050
+  },
+  "queries": [
+    {
+      "query": "query_data/123SpinPlank/Query1.json",
+      "family": "123SpinPlank",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 24000,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/123SpinPlank/Query2.json",
+      "family": "123SpinPlank",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 24000,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/123SpinPlank/Query3.json",
+      "family": "123SpinPlank",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 1056,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/123SpinPlank/Query4.json",
+      "family": "123SpinPlank",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 1056,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/123SpinPlank/Query5.json",
+      "family": "123SpinPlank",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 24000,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/123SpinPlank/Query6.json",
+      "family": "123SpinPlank",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 24000,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/3SpinFwd/Query1.json",
+      "family": "3SpinFwd",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 1144,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/3SpinFwd/Query2.json",
+      "family": "3SpinFwd",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 1128,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/3SpinFwd/Query3.json",
+      "family": "3SpinFwd",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 728,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer1/Query1.json",
+      "family": "Designer1",
+      "state": "complete",
+      "candidate_pool_size": 4,
+      "selected": {
+        "fixed_order": 1,
+        "shortest": 5,
+        "hash": 1,
+        "screened": 2
+      },
+      "heldout_success_counts": {
+        "fixed_order": 16,
+        "shortest": 15,
+        "hash": 16,
+        "screened": 14
+      },
+      "heldout_trials": 16,
+      "difference": -0.0625,
+      "candidate_world_steps": 1672,
+      "replay_world_steps": 20425
+    },
+    {
+      "query": "query_data/Designer1/Query2.json",
+      "family": "Designer1",
+      "state": "complete",
+      "candidate_pool_size": 4,
+      "selected": {
+        "fixed_order": 0,
+        "shortest": 5,
+        "hash": 4,
+        "screened": 5
+      },
+      "heldout_success_counts": {
+        "fixed_order": 4,
+        "shortest": 8,
+        "hash": 2,
+        "screened": 8
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 936,
+      "replay_world_steps": 11300
+    },
+    {
+      "query": "query_data/Designer1/Query3.json",
+      "family": "Designer1",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 920,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer1/Query4.json",
+      "family": "Designer1",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2424,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer1/Query5.json",
+      "family": "Designer1",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 1720,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer1/Query6.json",
+      "family": "Designer1",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 752,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer2/Query1.json",
+      "family": "Designer2",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 1128,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer2/Query2.json",
+      "family": "Designer2",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 3608,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer2/Query3.json",
+      "family": "Designer2",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 24000,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer2/Query4.json",
+      "family": "Designer2",
+      "state": "complete",
+      "candidate_pool_size": 1,
+      "selected": {
+        "fixed_order": 5,
+        "shortest": 5,
+        "hash": 5,
+        "screened": 5
+      },
+      "heldout_success_counts": {
+        "fixed_order": 2,
+        "shortest": 2,
+        "hash": 2,
+        "screened": 2
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 24000,
+      "replay_world_steps": 75000
+    },
+    {
+      "query": "query_data/Designer3/Query1.json",
+      "family": "Designer3",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2096,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer3/Query2.json",
+      "family": "Designer3",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2480,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer3/Query3.json",
+      "family": "Designer3",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2104,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer3/Query4.json",
+      "family": "Designer3",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2280,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer3/Query5.json",
+      "family": "Designer3",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2096,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Designer3/Query6.json",
+      "family": "Designer3",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2088,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Hard/BigOne.json",
+      "family": "Hard",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 688,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Hard/BlockButtonWallWrap.json",
+      "family": "Hard",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 1168,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Hard/RevSpinLily9Jumps.json",
+      "family": "Hard",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 24000,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Hard/SpinnerTrussButton.json",
+      "family": "Hard",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2216,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Hard/UpAndDownFull.json",
+      "family": "Hard",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 24000,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Hard/UpAndDownMid.json",
+      "family": "Hard",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2920,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/Hard/UpAndDownSmall.json",
+      "family": "Hard",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 24000,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/MultiPlatRide/Query1.json",
+      "family": "MultiPlatRide",
+      "state": "complete",
+      "candidate_pool_size": 1,
+      "selected": {
+        "fixed_order": 2,
+        "shortest": 2,
+        "hash": 2,
+        "screened": 2
+      },
+      "heldout_success_counts": {
+        "fixed_order": 10,
+        "shortest": 10,
+        "hash": 10,
+        "screened": 10
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 6784,
+      "replay_world_steps": 21275
+    },
+    {
+      "query": "query_data/MultiPlatRide/Query2.json",
+      "family": "MultiPlatRide",
+      "state": "complete",
+      "candidate_pool_size": 1,
+      "selected": {
+        "fixed_order": 3,
+        "shortest": 3,
+        "hash": 3,
+        "screened": 3
+      },
+      "heldout_success_counts": {
+        "fixed_order": 9,
+        "shortest": 9,
+        "hash": 9,
+        "screened": 9
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 6800,
+      "replay_world_steps": 21250
+    },
+    {
+      "query": "query_data/MultiPlatRide/Query3.json",
+      "family": "MultiPlatRide",
+      "state": "complete",
+      "candidate_pool_size": 2,
+      "selected": {
+        "fixed_order": 2,
+        "shortest": 2,
+        "hash": 2,
+        "screened": 6
+      },
+      "heldout_success_counts": {
+        "fixed_order": 2,
+        "shortest": 2,
+        "hash": 2,
+        "screened": 12
+      },
+      "heldout_trials": 16,
+      "difference": 0.625,
+      "candidate_world_steps": 4408,
+      "replay_world_steps": 27500
+    },
+    {
+      "query": "query_data/PlatSlideCheck/Query1.json",
+      "family": "PlatSlideCheck",
+      "state": "complete",
+      "candidate_pool_size": 7,
+      "selected": {
+        "fixed_order": 0,
+        "shortest": 7,
+        "hash": 5,
+        "screened": 1
+      },
+      "heldout_success_counts": {
+        "fixed_order": 12,
+        "shortest": 13,
+        "hash": 6,
+        "screened": 14
+      },
+      "heldout_trials": 16,
+      "difference": 0.0625,
+      "candidate_world_steps": 4184,
+      "replay_world_steps": 92150
+    },
+    {
+      "query": "query_data/PlatSlideCheck/Query2.json",
+      "family": "PlatSlideCheck",
+      "state": "complete",
+      "candidate_pool_size": 1,
+      "selected": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_success_counts": {
+        "fixed_order": 5,
+        "shortest": 5,
+        "hash": 5,
+        "screened": 5
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 6728,
+      "replay_world_steps": 7225
+    },
+    {
+      "query": "query_data/PlatSlideCheck/Query3.json",
+      "family": "PlatSlideCheck",
+      "state": "complete",
+      "candidate_pool_size": 4,
+      "selected": {
+        "fixed_order": 2,
+        "shortest": 5,
+        "hash": 6,
+        "screened": 6
+      },
+      "heldout_success_counts": {
+        "fixed_order": 6,
+        "shortest": 3,
+        "hash": 14,
+        "screened": 14
+      },
+      "heldout_trials": 16,
+      "difference": 0.6875,
+      "candidate_world_steps": 5456,
+      "replay_world_steps": 70750
+    },
+    {
+      "query": "query_data/RevSpinLily/Query1.json",
+      "family": "RevSpinLily",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 19304,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/RevSpinLily/Query2.json",
+      "family": "RevSpinLily",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 6488,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/RevSpinLily/Query3.json",
+      "family": "RevSpinLily",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 10216,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/RidePlatDoor/Query1.json",
+      "family": "RidePlatDoor",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 24000,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/RidePlatDoor/Query2.json",
+      "family": "RidePlatDoor",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 19008,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/RidePlatDoor/Query3.json",
+      "family": "RidePlatDoor",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 9312,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/RidePlatDoor/Query4.json",
+      "family": "RidePlatDoor",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 24000,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/RunToSafety/Query1.json",
+      "family": "RunToSafety",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 1888,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/RunToSafety/Query2.json",
+      "family": "RunToSafety",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 648,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/RunToSafety/Query3.json",
+      "family": "RunToSafety",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2984,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/SineWave/Query1.json",
+      "family": "SineWave",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2424,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/SineWave/Query2.json",
+      "family": "SineWave",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2320,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/SlashingLava/Query1.json",
+      "family": "SlashingLava",
+      "state": "complete",
+      "candidate_pool_size": 1,
+      "selected": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_success_counts": {
+        "fixed_order": 1,
+        "shortest": 1,
+        "hash": 1,
+        "screened": 1
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 3888,
+      "replay_world_steps": 12175
+    },
+    {
+      "query": "query_data/SlashingLava/Query2.json",
+      "family": "SlashingLava",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2168,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/SpikyLogRoll/Query1.json",
+      "family": "SpikyLogRoll",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 720,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/SpikyLogRoll/Query2.json",
+      "family": "SpikyLogRoll",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 528,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/TwoWaySlowSpin/Query1.json",
+      "family": "TwoWaySlowSpin",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 1064,
+      "replay_world_steps": 0
+    },
+    {
+      "query": "query_data/TwoWaySlowSpin/Query2.json",
+      "family": "TwoWaySlowSpin",
+      "state": "complete",
+      "candidate_pool_size": 0,
+      "selected": {
+        "fixed_order": null,
+        "shortest": null,
+        "hash": null,
+        "screened": null
+      },
+      "heldout_success_counts": {
+        "fixed_order": 0,
+        "shortest": 0,
+        "hash": 0,
+        "screened": 0
+      },
+      "heldout_trials": 16,
+      "difference": 0.0,
+      "candidate_world_steps": 2576,
+      "replay_world_steps": 0
+    }
+  ]
+}

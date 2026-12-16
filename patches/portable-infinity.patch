@@ -1,0 +1,54 @@
+diff --git a/include/madrona/broadphase.hpp b/include/madrona/broadphase.hpp
+index 2028fd9..f014d0d 100644
+--- a/include/madrona/broadphase.hpp
++++ b/include/madrona/broadphase.hpp
+@@ -1,3 +1,4 @@
++#include <limits>
+ #pragma once
+ 
+ #include <madrona/math.hpp>
+@@ -35,7 +36,7 @@ public:
+                     math::Vector3 d,
+                     float *out_hit_t,
+                     math::Vector3 *out_hit_normal,
+-                    float t_max = float(INFINITY));
++                    float t_max = float(std::numeric_limits<float>::infinity()));
+ 
+     void updateLeafPosition(LeafID leaf_id,
+                             const math::Vector3 &pos,
+diff --git a/src/importer/gltf.cpp b/src/importer/gltf.cpp
+index 85688dd..97e2187 100644
+--- a/src/importer/gltf.cpp
++++ b/src/importer/gltf.cpp
+@@ -1,3 +1,4 @@
++#include <limits>
+ #include "gltf.hpp"
+ 
+ #include <madrona/crash.hpp>
+@@ -865,7 +866,7 @@ static bool gltfLoad(const char *gltf_filename,
+             float attenuation_distance;
+             mat_err = jsonGetOr(
+                 loader, volume_ext["attenuationDistance"],
+-                INFINITY, attenuation_distance);
++                std::numeric_limits<float>::infinity(), attenuation_distance);
+             if (mat_err) return false;
+ 
+             math::Vector3 attenuation_color;
+diff --git a/src/physics/physics_assets.cpp b/src/physics/physics_assets.cpp
+index 93fc787..d1f23bf 100644
+--- a/src/physics/physics_assets.cpp
++++ b/src/physics/physics_assets.cpp
+@@ -1,3 +1,4 @@
++#include <limits>
+ #include <madrona/physics_assets.hpp>
+ #include <madrona/importer.hpp>
+ 
+@@ -1018,7 +1019,7 @@ static inline MassProperties computeMassProperties(
+             // object must as well
+ 
+             return MassProperties {
+-                Diag3x3::uniform(INFINITY),
++                Diag3x3::uniform(std::numeric_limits<float>::infinity()),
+                 Vector3::zero(),
+                 Quat { 1, 0, 0, 0 },
+             };
