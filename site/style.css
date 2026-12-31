@@ -2,3 +2,13 @@
 
 h1,h2{overflow-wrap:anywhere}.opening>*,.section-heading>*,.trial-review>*,.review-note>*{min-width:0}.transport{container-type:inline-size}.transport label{min-width:0}.transport input{max-width:100%}@container(max-width:28em){.transport label{display:grid;flex-basis:100%}.transport input{width:100%}}
 .candidate-row{flex-wrap:wrap}.candidate-row label{flex:0 1 280px;min-width:0;width:100%}.candidate-row select{width:100%;min-width:0}.candidate-row p{flex:1 1 360px}html[data-large-text=true] .candidate-row{display:grid;grid-template-columns:1fr;gap:16px}html[data-large-text=true] .selected-heading{display:block}html[data-large-text=true] .selected-heading>p{margin-top:16px}html[data-large-text=true] .opening{grid-template-columns:1fr}html[data-large-text=true] .finding{border-left:0;border-top:1px solid var(--line);padding:24px 0 0}
+
+.query-tools label, .query-tools input {
+  min-width: 0;
+}
+.query-tools input {
+  max-width: 100%;
+}
+#query-summary {
+  overflow-wrap: anywhere;
+}
