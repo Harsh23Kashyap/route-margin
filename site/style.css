@@ -12,3 +12,11 @@ h1,h2{overflow-wrap:anywhere}.opening>*,.section-heading>*,.trial-review>*,.revi
 #query-summary {
   overflow-wrap: anywhere;
 }
+
+.mobile-plot-labels { display: none; }
+
+@media (max-width: 40rem) {
+  #height text, #differences text { display: none; }
+  .mobile-plot-labels:not([hidden]) { display: grid; gap: 0.25rem; font-size: 0.875rem; margin-block: 0.375rem; }
+  #height-labels { color: #d3ccbd; }
+}
