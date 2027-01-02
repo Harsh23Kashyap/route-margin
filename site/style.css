@@ -20,3 +20,5 @@ h1,h2{overflow-wrap:anywhere}.opening>*,.section-heading>*,.trial-review>*,.revi
   .mobile-plot-labels:not([hidden]) { display: grid; gap: 0.25rem; font-size: 0.875rem; margin-block: 0.375rem; }
   #height-labels { color: #d3ccbd; }
 }
+
+.map-key{display:flex;flex-wrap:wrap;gap:.35rem 1rem;list-style:none;margin:.25rem 0 .8rem;padding:0;font-size:.875rem}.map-key li{display:flex;align-items:center;gap:.4rem}.map-key span{width:1.1rem;border-top:3px solid}.map-key .replayed{border-color:#e9bd65}.map-key .remaining{border-color:#938b78}.map-key .loss{width:.45rem;height:.45rem;border:0;border-radius:50%;background:#ed9f85}
